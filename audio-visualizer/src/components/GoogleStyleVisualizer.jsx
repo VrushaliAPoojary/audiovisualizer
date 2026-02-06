@@ -259,4 +259,6 @@ export default function GoogleStyleVisualizer() {
       <audio ref={audioRef} src={audioSrc || ""} style={{ display: "none" }} crossOrigin="anonymous" />
     </div>
   );
+
+  
 }
